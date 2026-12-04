@@ -1,10 +1,10 @@
-Microsoft Sentinel Security Home-Lab
-1. Project Overview
+#Microsoft Sentinel Security Home-Lab
+##1. Project Overview
 This project implements a basic Microsoft Sentinel environment which collects security related information from a Windows VM that is non-public.
 
 This is not a Honeypot project, the objective was to understand how Windows security events can be collected, centralised, queried and analysed to identify potentially suspicious authentication activity. 
 
-2. Architecture Components
+##2. Architecture Components
 Windows VM - This is the monitored endpoint, it is not a honeypot as the VM was configured to be non-public. It is a A standard internal Windows client or server sending its own logs to Sentinel via the Azure Monitor Agent (AMA).
 
 Azure Monitor Agent (AMA) - Software installed within the Windows VM that collects the telemetry. Such as security events etc. The collected info is sent to the log analytics workspace. This is paired with a Data Collection Rule (DCR), which tells the AMA which which logs to grab and where to send them.
@@ -17,7 +17,7 @@ Microsoft Sentinel - Cloud Native SIEM and SOAR platform that collects security 
 
 Kusto Query Language (KQL) - Used to query and analyse security events.
 
-3. Telemetry Flow
+##3. Telemetry Flow
 
 The lab follows this general sequence:
 
@@ -29,7 +29,7 @@ Microsoft Sentinel uses the workspace data to perform security monitoring and de
 Scheduled analytics rules evaluate the events against defined detection conditions.
 When a rule matches, Sentinel can generate an alert and create an incident for investigation.
 
-4. Environment Limitations
+##4. Environment Limitations
 
 This is an educational lab environment rather than a production SOC deployment.
 
