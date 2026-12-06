@@ -42,14 +42,14 @@ The VM was deployed without a public IP address to avoid exposing it directly to
 
 ### Virtual Machine Configuration
 
-Operating System - Windows Server 2022 Datacenter Azure Edition - x64
-Image Generation - Gen2
-VM Size - Standard B1ms (1 vcpu, 2 GiB memory)
-vCPUs - 1
-Memory - 2 GiB
-Region - UAE North
-Public IP - None
-Disk - Standard SSD LRS
+Operating System - Windows Server 2022 Datacenter Azure Edition - x64<br>
+Image Generation - Gen2<br>
+VM Size - Standard B1ms (1 vcpu, 2 GiB memory)<br>
+vCPUs - 1<br>
+Memory - 2 GiB<br>
+Region - UAE North<br>
+Public IP - None<br>
+Disk - Standard SSD LRS<br>
 
 ### Virtual Machine Overview
 ![Azure Resource Group](../Screenshots/VMOverview.png)
