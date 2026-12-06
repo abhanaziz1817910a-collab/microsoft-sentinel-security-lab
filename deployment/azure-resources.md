@@ -33,4 +33,23 @@ By connecting Sentinel to the Log Analytics workspace, we were able to use the c
 ### Microsoft Sentinel Overview
 ![Azure Resource Group](../Screenshots/MicrosoftSentinel.png)
 
+## 4. Windows Virtual Machine 
+A Windows Server virtual machine named `VMSOCWindows` was deployed in the `RG-SOC-Lab` resource group.
 
+The VM was configured with Windows Server 2022 Datacenter Azure Edition (x64 Gen2) and used as the monitored endpoint for the security monitoring environment.
+
+The VM was deployed without a public IP address to avoid exposing it directly to the internet. Azure Bastion Developer was used to access the machine for configuration and testing.
+
+### Virtual Machine Configuration
+
+Operating System - Windows Server 2022 Datacenter Azure Edition - x64
+Image Generation - Gen2
+VM Size - Standard B1ms (1 vcpu, 2 GiB memory)
+vCPUs - 1
+Memory - 2 GiB
+Region - UAE North
+Public IP - None
+Disk - Standard SSD LRS
+
+### Virtual Machine Overview
+![Azure Resource Group](../Screenshots/VMOverview.png)
