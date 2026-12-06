@@ -7,4 +7,4 @@ It was used to organise and manage all the
 Azure resources associated with this project.
 
 ### Resource Group Overview
-![Azure Resource Group](..Screenshots/ResourceGroupOverview1.png)
+![Azure Resource Group](../Screenshots/ResourceGroupOverview1.png)
