@@ -11,7 +11,7 @@ Azure resources associated with this project.
 ![Azure Resource Group](../Screenshots/ResourceGroupOverview2.png)
 ![Azure Resource Group](../Screenshots/ResourceGroupOverview3.png)
 
-#2. Log Analytics Workspace
+# 2. Log Analytics Workspace
 A Log Analytics workspace named `LAW-SOC-Lab` was created in the UAE North region.
 
 The workspace acts as a centralised repository for collecting and storing the Windows security events forwarded by the Azure Monitor Agent (AMA).
