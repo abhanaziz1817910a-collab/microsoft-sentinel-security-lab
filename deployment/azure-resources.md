@@ -22,3 +22,15 @@ It allows the collected data to be queried and analysed using Kusto Query Langua
 
 ### Log Analytics Workspace Overview
 ![Azure Resource Group](../Screenshots/LogAnalyticsWorkspace.png)
+
+## 3. Microsoft Sentinel
+Microsoft Sentinel was enabled on the `LAW-SOC-Lab` Log Analytics workspace.
+
+Microsoft Sentinel is a cloud-native Security Information and Event Management (SIEM) platform used to monitor security data, detect suspicious activity, generate alerts and create incidents for investigation.
+
+By connecting Sentinel to the Log Analytics workspace, we were able to use the collected Windows Security events for security monitoring and detection.
+
+### Microsoft Sentinel Overview
+![Azure Resource Group](../Screenshots/MicrosoftSentinel.png)
+
+
