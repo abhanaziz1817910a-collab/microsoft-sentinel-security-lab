@@ -34,6 +34,12 @@ This provided an overview of the different types of Windows events collected by 
 
 ![Azure Resource Group](../Screenshots/TelemetryOverview.png)
 
+To verify that the monitoring setup was working, I performed a controlled failed login attempt I performed a controlled failed login attempt on the Windows virtual machine. The resulting Windows Security event (Event ID 4625) was collected and made available in the Log Analytics workspace.
+
+A KQL query within the Microsoft Sentinel Logs was run to investigate the event and including relevant information about the event.
+
+![Azure Resource Group](../Screenshots/FailedLogonInvestigation.png)
+
 ## KQL Queries
 
 ## Analytics Rule
