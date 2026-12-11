@@ -26,6 +26,11 @@ Following these steps, Azure will handle the deployment automatically. A DCR wil
 ![Azure Resource Group](../Screenshots/AzureMonitorWindowsAgent.png)
 
 ## Telemetry Collection 
+After configuring the Windows Security Events via AMA connector and the associated Data Collection Rule, Windows Security events from the VM were forwarded to the Log Analytics workspace.
+
+The SecurityEvent table was queried using Kusto Query Language (KQL) to verify the collected events and inspect the available Windows security activity.
+
+The collected events included process creation (Event ID 4688), failed logon attempts (Event ID 4625) and scheduled task updates (Event ID 4702).
 
 ## KQL Queries
 
