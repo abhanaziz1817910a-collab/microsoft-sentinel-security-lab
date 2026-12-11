@@ -1,8 +1,28 @@
 # Monitoring and Detection Setup
 
-## Azure Monitor Agent (AMA)
+## Azure Monitor Agent (AMA) and Data Collection Rule (DCR)
+The Windows Security Events via AMA data connector was configured through Microsoft Sentinel.
 
-## Data Collection Rule (DCR)
+During the setup, the Windows VM (`VMSOCWindows`) was selected as the target machine and a Data Collection Rule named `DCR-Windows-Security` was created.
+
+This configuration deployed the Azure Monitor Agent (AMA) extension to the VM and associated the DCR with it.
+
+The Azure Monitor Agent collects the selected Windows Security events, while the DCR defines which events are collected and where the telemetry is sent.
+
+### Steps taken to configure the AMA and DCR
+1. Open Microsoft Sentinel
+2. Go to **Content Hub**
+3. Search and Install `Windows Security Events by AMA`
+4. Select it and click on `Open connector page`
+5. Create `Data collection Rule`
+6. Select the VM for our project
+7. Selected Common event collection level
+8. Complete
+
+Following these steps, Azure will handle the deployment automatically. A DCR will be created and associated with the selected VM. An AMA will automatically be created with the selected VM
+
+### Extension Overview
+
 
 ## Telemetry Collection 
 
