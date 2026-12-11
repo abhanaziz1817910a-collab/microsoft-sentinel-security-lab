@@ -22,7 +22,8 @@ The Azure Monitor Agent collects the selected Windows Security events, while the
 Following these steps, Azure will handle the deployment automatically. A DCR will be created and associated with the selected VM. An AMA will automatically be created with the selected VM
 
 ### Extension Overview
-
+![Azure Resource Group](../Screenshots/DataCollectionRule.png)
+![Azure Resource Group](../Screenshots/AzureMonitorWindowsAgent.png)
 
 ## Telemetry Collection 
 
