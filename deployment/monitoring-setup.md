@@ -30,7 +30,9 @@ After configuring the Windows Security Events via AMA connector and the associat
 
 The SecurityEvent table was queried using Kusto Query Language (KQL) to verify the collected events and inspect the available Windows security activity.
 
-The collected events included process creation (Event ID 4688), failed logon attempts (Event ID 4625) and scheduled task updates (Event ID 4702).
+This provided an overview of the different types of Windows events collected by the workspace
+
+![Azure Resource Group](../Screenshots/TelemetryOverview.png)
 
 ## KQL Queries
 
